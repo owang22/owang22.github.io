@@ -1,7 +1,7 @@
 ---
 title: "publications"
 layout: default
-subtitle: "Workshop papers, journal articles, and preprints. Newest first."
+subtitle: "Papers under review, workshop papers, and journal articles. Newest first."
 ---
 
 {% assign by_year = site.data.publications | group_by: "year" %}

@@ -1,5 +1,12 @@
 # Newest first. "selected: true" shows the paper on the home page.
 
+- title: "Changed or Mistaken? Identifying the Cause of Contradictions in Long-Term Robot Memory"
+  authors: "O. Wang, K. Nguyen, M. Srivastava"
+  venue: "Robotics: Science and Systems (RSS) 2027"
+  note: "under review"
+  year: "Under review"
+  badge: "RSS"
+
 - title: "How Should a Home Robot Update Its Memories When Human Routines Change?"
   authors: "O. Wang, M. Srivastava"
   venue: "CoRL 2026 Workshop on Memory for Robot Foundation Models (RoboMem)"
